@@ -219,3 +219,7 @@ The pipeline, chunk settings, embedding model, MMR retrieval with `k` = 2 and th
 Refactored from my Google Colab notebook. A cleaned copy without outputs is kept in [`notebooks/Rag_with_Langchain.ipynb`](notebooks/Rag_with_Langchain.ipynb); it follows the same steps in the same order and calls the code in `src/`.
 
 The pipeline follows the standard LangChain retrieval-augmented generation pattern found in LangChain's documentation and many public tutorials: load, split, embed, store, retrieve, prompt. It is not a novel design.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
