@@ -1,0 +1,33 @@
+# Paths are relative to the folder the commands are run from (the repository root).
+
+# Your own PDF. No document ships with this repository.
+pdf_path: data/document.pdf
+
+# Where the Chroma index is stored by `python -m pdf_rag.ingest`.
+persist_dir: index/chroma
+collection_name: pdf_rag
+
+# Number of pages to index, counted from the start of the PDF. null means every page.
+# The original notebook indexed only the first 50 pages (max_pages: 50).
+max_pages: null
+
+# RecursiveCharacterTextSplitter settings, measured in characters.
+chunk_size: 1000
+chunk_overlap: 0
+
+# FastEmbed model. Re-run ingest after changing it, because stored vectors depend on it.
+embedding_model: thenlper/gte-large
+
+# Retrieval: "mmr" (maximal marginal relevance) or "similarity".
+# fetch_k is the number of candidates MMR chooses from; 20 is the library default the notebook used.
+search_type: mmr
+k: 2
+fetch_k: 20
+
+# Chat model served through OpenRouter's OpenAI-compatible endpoint.
+# The original notebook used "openai/gpt-oss-20b:free"; see the README for why this differs.
+llm_model: openai/gpt-oss-20b
+llm_base_url: https://openrouter.ai/api/v1
+
+# null leaves the sampling temperature at the provider's default, as the notebook did.
+temperature: null

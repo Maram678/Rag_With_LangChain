@@ -1,5 +1,0 @@
-langchain
-jupyter
-openai  # If using OpenAI API
-faiss-cpu  # Or faiss-gpu if needed for vector stores
-python-dotenv  # For environment variables

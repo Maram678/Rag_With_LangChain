@@ -1,21 +1,24 @@
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-
-# Virtual environments
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
 venv/
-env/
-ENV/
+.ipynb_checkpoints/
 
-# IDE files
+# Secrets
+.env
+
+# Documents and the vector index are supplied and built locally, never committed
+data/
+index/
+chroma_db/
+outputs/
+*.pdf
+
+# Editors and operating systems
 .vscode/
 .idea/
-
-# OS files
 .DS_Store
 Thumbs.db
