@@ -1,0 +1,3 @@
+# Comparison only: the documented defaults with plain similarity search instead of MMR.
+# Uses the same index as configs/default.yaml.
+search_type: similarity

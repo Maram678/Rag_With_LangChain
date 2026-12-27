@@ -1,0 +1,5 @@
+# Comparison only: 200 characters of chunk overlap and plain similarity search.
+# Reads the index built with eval/configs/overlap200_mmr.yaml.
+persist_dir: index/chroma_overlap200
+chunk_overlap: 200
+search_type: similarity

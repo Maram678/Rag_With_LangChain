@@ -1,0 +1,4 @@
+# Comparison only: the documented defaults with 200 characters of chunk overlap.
+# Needs its own index, built with: python -m pdf_rag.ingest --config eval/configs/overlap200_mmr.yaml
+persist_dir: index/chroma_overlap200
+chunk_overlap: 200
