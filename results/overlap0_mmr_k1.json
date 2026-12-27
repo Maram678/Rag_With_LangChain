@@ -1,0 +1,368 @@
+{
+  "k": 1,
+  "search_type": "mmr",
+  "questions": 45,
+  "hit_rate": 0.4444444444444444,
+  "results": [
+    {
+      "question": "In the summary of the tensors section, how do in-place updates such as Z[:] = ... or X += Y behave with respect to memory?",
+      "expected_page": 95,
+      "retrieved_pages": [
+        94
+      ],
+      "hit": false
+    },
+    {
+      "question": "In the data preprocessing example, what value does mean imputation fill in for a missing room count, and what does a missingness indicator add?",
+      "expected_page": 100,
+      "retrieved_pages": [
+        100
+      ],
+      "hit": true
+    },
+    {
+      "question": "How do the test errors of degree 1, 3 and 19 polynomial fits change as the training set grows from 20 to 1,000 examples?",
+      "expected_page": 200,
+      "retrieved_pages": [
+        197
+      ],
+      "hit": false
+    },
+    {
+      "question": "What validation accuracy does softmax regression reach on Fashion-MNIST after 10 epochs, and how many of the first 256 validation images does it get wrong?",
+      "expected_page": 240,
+      "retrieved_pages": [
+        247
+      ],
+      "hit": false
+    },
+    {
+      "question": "How much does inserting one 256-unit ReLU hidden layer improve validation accuracy over softmax regression on Fashion-MNIST?",
+      "expected_page": 290,
+      "retrieved_pages": [
+        465
+      ],
+      "hit": false
+    },
+    {
+      "question": "What fraction of the nonzero first-layer gradients of the MLP fall into fp16's subnormal range without loss scaling?",
+      "expected_page": 380,
+      "retrieved_pages": [
+        380
+      ],
+      "hit": true
+    },
+    {
+      "question": "What validation accuracy does AlexNet reach on Fashion-MNIST after 10 epochs, and how does it compare with LeNet?",
+      "expected_page": 480,
+      "retrieved_pages": [
+        470
+      ],
+      "hit": false
+    },
+    {
+      "question": "How many weights would ordinary dense 3x3 convolutions need in place of the seven separable blocks of MiniMobileNet, and how does that compare with the separable layers?",
+      "expected_page": 530,
+      "retrieved_pages": [
+        530
+      ],
+      "hit": true
+    },
+    {
+      "question": "How does the toy BPE tokenizer split the word 'hugs' into tokens?",
+      "expected_page": 600,
+      "retrieved_pages": [
+        596
+      ],
+      "hit": false
+    },
+    {
+      "question": "Where is the 'backward pass by hand' exercise of the backpropagation through time section adapted from?",
+      "expected_page": 650,
+      "retrieved_pages": [
+        650
+      ],
+      "hit": true
+    },
+    {
+      "question": "With batch size 256, how many passes over the Fashion-MNIST training images does a 2,000-step optimizer test run make?",
+      "expected_page": 700,
+      "retrieved_pages": [
+        754
+      ],
+      "hit": false
+    },
+    {
+      "question": "Under standard parametrization in the scaling-up section, how are the weights and biases of the MLP initialized and how is the learning rate shared?",
+      "expected_page": 760,
+      "retrieved_pages": [
+        760
+      ],
+      "hit": true
+    },
+    {
+      "question": "Why does shifting the query and key positions by the same amount leave the rotary embedding attention score unchanged?",
+      "expected_page": 820,
+      "retrieved_pages": [
+        819
+      ],
+      "hit": false
+    },
+    {
+      "question": "In the stream variance budget exercise, what standard deviation are W_o and W_2 drawn with?",
+      "expected_page": 880,
+      "retrieved_pages": [
+        873
+      ],
+      "hit": false
+    },
+    {
+      "question": "What compute-optimal model size and number of training tokens does the Hoffmann et al. fit give at Chinchilla's training budget?",
+      "expected_page": 940,
+      "retrieved_pages": [
+        940
+      ],
+      "hit": true
+    },
+    {
+      "question": "What is the ridge point of the authors' machine with four RTX 4090 GPUs, and what does it mean?",
+      "expected_page": 1080,
+      "retrieved_pages": [
+        1060
+      ],
+      "hit": false
+    },
+    {
+      "question": "What fraction of GPU memory does JAX's default allocator preallocate on startup, and how can it be disabled?",
+      "expected_page": 1150,
+      "retrieved_pages": [
+        1150
+      ],
+      "hit": true
+    },
+    {
+      "question": "In the exploration section, what do the reset and step methods of the ModelEnv class do?",
+      "expected_page": 1220,
+      "retrieved_pages": [
+        1220
+      ],
+      "hit": true
+    },
+    {
+      "question": "After how many steps do CartPole and Pendulum episodes end because of the time limit?",
+      "expected_page": 1300,
+      "retrieved_pages": [
+        1319
+      ],
+      "hit": false
+    },
+    {
+      "question": "In the divergence example with off-policy weighting, how much has the sup norm of the weights grown after a thousand sweeps?",
+      "expected_page": 1380,
+      "retrieved_pages": [
+        1380
+      ],
+      "hit": true
+    },
+    {
+      "question": "What default values of beta and epsilon does the grpo_step function use?",
+      "expected_page": 1460,
+      "retrieved_pages": [
+        711
+      ],
+      "hit": false
+    },
+    {
+      "question": "Which architectural conventions does DCGAN use for activations, batch normalization and weight initialization?",
+      "expected_page": 1530,
+      "retrieved_pages": [
+        1533
+      ],
+      "hit": false
+    },
+    {
+      "question": "How does the conditional flow matching loss relate to regression onto the unknown marginal velocity field?",
+      "expected_page": 1600,
+      "retrieved_pages": [
+        2926
+      ],
+      "hit": false
+    },
+    {
+      "question": "How many network evaluations does sampling on the EDM grid with 25 steps take, compared with the linear grid?",
+      "expected_page": 1680,
+      "retrieved_pages": [
+        1650
+      ],
+      "hit": false
+    },
+    {
+      "question": "How does subsampling of high-frequency words decide whether to keep a token when pretraining word embeddings?",
+      "expected_page": 1760,
+      "retrieved_pages": [
+        1760
+      ],
+      "hit": true
+    },
+    {
+      "question": "Why does applying the ReLU before or after max-over-time pooling give the same TextCNN encoding?",
+      "expected_page": 1820,
+      "retrieved_pages": [
+        1820
+      ],
+      "hit": true
+    },
+    {
+      "question": "How does the region of interest pooling layer of Fast R-CNN differ from an ordinary pooling layer in how its output shape is set?",
+      "expected_page": 1900,
+      "retrieved_pages": [
+        1899
+      ],
+      "hit": false
+    },
+    {
+      "question": "Why is np.clip needed when computing the angle between two vectors with np.arccos?",
+      "expected_page": 1960,
+      "retrieved_pages": [
+        1960
+      ],
+      "hit": true
+    },
+    {
+      "question": "In the principal component figure, how many points are in the cloud and by how many degrees are its axes rotated?",
+      "expected_page": 2050,
+      "retrieved_pages": [
+        2050
+      ],
+      "hit": true
+    },
+    {
+      "question": "Why must f be differentiable at (u, v), and not merely have partial derivatives, for the multivariable chain rule to hold?",
+      "expected_page": 2120,
+      "retrieved_pages": [
+        129
+      ],
+      "hit": false
+    },
+    {
+      "question": "What does L-smoothness require of the Hessian eigenvalues of a twice continuously differentiable function, and why has x^4/4 no global smoothness constant?",
+      "expected_page": 2200,
+      "retrieved_pages": [
+        2200
+      ],
+      "hit": true
+    },
+    {
+      "question": "In the interpolation exercise on SGD, what convergence does single-example SGD with a constant step size reach when every example is fit exactly, and whose analysis does it follow?",
+      "expected_page": 2280,
+      "retrieved_pages": [
+        2274
+      ],
+      "hit": false
+    },
+    {
+      "question": "Which algebraic rewrites avoid catastrophic cancellation in log(1 + x), e^x - 1 and 1 - cos x near zero?",
+      "expected_page": 2360,
+      "retrieved_pages": [
+        2356
+      ],
+      "hit": false
+    },
+    {
+      "question": "If A is a wide matrix of full row rank and x is Gaussian, what is the distribution of Ax + b?",
+      "expected_page": 2440,
+      "retrieved_pages": [
+        2440
+      ],
+      "hit": true
+    },
+    {
+      "question": "What bound on the empirical Rademacher complexity holds for a two-layer ReLU network with norm-bounded weights, and does it depend on the width?",
+      "expected_page": 2600,
+      "retrieved_pages": [
+        2590
+      ],
+      "hit": false
+    },
+    {
+      "question": "Which of the six f-divergences in the comparison are symmetric, and what Jensen-Shannon value is printed for the pair of distributions?",
+      "expected_page": 2680,
+      "retrieved_pages": [
+        2680
+      ],
+      "hit": true
+    },
+    {
+      "question": "Why does the KSG mutual information estimator stall as the dimension grows?",
+      "expected_page": 2760,
+      "retrieved_pages": [
+        2760
+      ],
+      "hit": true
+    },
+    {
+      "question": "What is the variance of the Hutchinson trace estimator for Gaussian probes and for Rademacher probes?",
+      "expected_page": 2840,
+      "retrieved_pages": [
+        2836
+      ],
+      "hit": false
+    },
+    {
+      "question": "What regression target does denoising score matching use?",
+      "expected_page": 2900,
+      "retrieved_pages": [
+        2900
+      ],
+      "hit": true
+    },
+    {
+      "question": "Which three further reading entries do the authors suggest reading first at the end of the dynamics chapter?",
+      "expected_page": 2950,
+      "retrieved_pages": [
+        2959
+      ],
+      "hit": false
+    },
+    {
+      "question": "Which topics are collected in the Attic part of the book?",
+      "expected_page": 3020,
+      "retrieved_pages": [
+        3020
+      ],
+      "hit": true
+    },
+    {
+      "question": "At which learning rates is the softmax classification objective evaluated in the hyperparameter optimization API exercise?",
+      "expected_page": 3060,
+      "retrieved_pages": [
+        3060
+      ],
+      "hit": true
+    },
+    {
+      "question": "With eta = 3, r_min = 1 and r_max = 9, how many trials and epochs does one round of successive halving use?",
+      "expected_page": 3100,
+      "retrieved_pages": [
+        3099
+      ],
+      "hit": false
+    },
+    {
+      "question": "How does matrix factorization predict a rating, and which competition made the method prominent?",
+      "expected_page": 3120,
+      "retrieved_pages": [
+        3124
+      ],
+      "hit": false
+    },
+    {
+      "question": "What learning rate and embedding size are used to train the factorization machine on the advertising dataset?",
+      "expected_page": 3150,
+      "retrieved_pages": [
+        3148
+      ],
+      "hit": false
+    }
+  ]
+}

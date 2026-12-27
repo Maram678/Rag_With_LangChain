@@ -1,0 +1,98 @@
+{
+  "started_utc": "2026-12-27T17:06:07+00:00",
+  "finished_utc": "2026-12-27T20:39:03+00:00",
+  "part": "overlap0",
+  "where": "Kaggle CPU script kernel maramkhalid67/pf-rag-langchain-overlap0",
+  "repository_commit": "d42ea3eb3e9909adff7ff1685a365037a1e14106",
+  "pdf_url": "https://d2l.ai/d2l-en.pdf",
+  "pdf_sha256": "05622e4e874eb4027f6ea690269c8e0d64f72db75067b7978eb09676e183b9df",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "cpu_count": 4,
+  "packages": [
+    "chromadb==1.5.9",
+    "fastembed==0.10.0",
+    "langchain==1.4.7",
+    "langchain-chroma==1.2.0",
+    "langchain-classic==1.1.0",
+    "langchain-community==0.4.2",
+    "langchain-core==1.9.7",
+    "langchain-openai==1.8.11",
+    "langchain-protocol==0.0.22",
+    "langchain-text-splitters==1.2.0",
+    "onnxruntime==1.32.0",
+    "pypdf==7.1.0"
+  ],
+  "commands": [
+    {
+      "command": "git rev-parse HEAD",
+      "seconds": 0.0,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pip install -q -e '.[dev]'",
+      "seconds": 42.7,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pip freeze | grep -i -E '^(langchain|chromadb|fastembed|onnxruntime|pypdf)'",
+      "seconds": 1.1,
+      "returncode": 0
+    },
+    {
+      "command": "mkdir -p data && curl -sSL -o data/document.pdf https://d2l.ai/d2l-en.pdf",
+      "seconds": 0.5,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pytest -q",
+      "seconds": 7.6,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.ingest --config configs/default.yaml",
+      "seconds": 12578.4,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config configs/default.yaml --questions eval/questions.json --k 2 --output /kaggle/working/results/default_mmr_k2.json",
+      "seconds": 20.7,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config configs/default.yaml --questions eval/questions.json --k 1 --output /kaggle/working/results/overlap0_mmr_k1.json",
+      "seconds": 17.7,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config eval/configs/similarity.yaml --questions eval/questions.json --k 1 --output /kaggle/working/results/overlap0_similarity_k1.json",
+      "seconds": 17.7,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config eval/configs/similarity.yaml --questions eval/questions.json --k 2 --output /kaggle/working/results/overlap0_similarity_k2.json",
+      "seconds": 17.4,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config configs/default.yaml --questions eval/questions.json --k 4 --output /kaggle/working/results/overlap0_mmr_k4.json",
+      "seconds": 17.7,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config eval/configs/similarity.yaml --questions eval/questions.json --k 4 --output /kaggle/working/results/overlap0_similarity_k4.json",
+      "seconds": 17.3,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config configs/default.yaml --questions eval/questions.json --k 8 --output /kaggle/working/results/overlap0_mmr_k8.json",
+      "seconds": 17.7,
+      "returncode": 0
+    },
+    {
+      "command": "/usr/bin/python3 -m pdf_rag.evaluate --config eval/configs/similarity.yaml --questions eval/questions.json --k 8 --output /kaggle/working/results/overlap0_similarity_k8.json",
+      "seconds": 17.5,
+      "returncode": 0
+    }
+  ]
+}
