@@ -1,0 +1,15 @@
+{
+  "title": "Dive into Deep Learning",
+  "authors": ["Aston Zhang", "Zachary C. Lipton", "Mu Li", "Alexander J. Smola"],
+  "pdf_url": "https://d2l.ai/d2l-en.pdf",
+  "downloaded_utc": "2026-12-27T15:57Z",
+  "http_last_modified": "Thu, 03 Dec 2026 04:09:33 GMT",
+  "pdf_creation_date": "D:20261203030346-00'00'",
+  "size_bytes": 81403932,
+  "sha256": "05622e4e874eb4027f6ea690269c8e0d64f72db75067b7978eb09676e183b9df",
+  "pages": 3251,
+  "page_numbering": "one-based position in the PDF file; printed page n is PDF page n + 79 in the body",
+  "licence": "CC BY-SA 4.0 for the book text (sample code under a modified MIT licence)",
+  "licence_checked": "2026-12-27, github.com/d2l-ai/d2l-en: README 'License Summary', LICENSE (Creative Commons Attribution-ShareAlike 4.0 International Public License) and LICENSE-SUMMARY",
+  "committed": false
+}
