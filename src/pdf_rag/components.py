@@ -9,14 +9,42 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
+from langchain_core.embeddings import Embeddings
+
 from pdf_rag.config import Config, get_api_key
+
+
+class FastEmbedTextEmbeddings(Embeddings):
+    """LangChain embeddings backed directly by ``fastembed.TextEmbedding``.
+
+    This does what ``langchain_community``'s ``FastEmbedEmbeddings`` does with its default
+    settings (``embed`` for documents, ``query_embed`` for questions, at most 512 tokens,
+    batches of 256). That class could not be used: ``langchain-community`` 0.4.2 compares
+    package versions as strings, so it rejects FastEmbed 0.10.0 as older than 0.2.0.
+    """
+
+    def __init__(
+        self, model_name: str, max_length: int = 512, batch_size: int = 256, model: Any = None
+    ) -> None:
+        if model is None:
+            from fastembed import TextEmbedding
+
+            model = TextEmbedding(model_name=model_name, max_length=max_length)
+        self.model_name = model_name
+        self.batch_size = batch_size
+        self.model = model
+
+    def embed_documents(self, texts: list[str]) -> list[list[float]]:
+        vectors = self.model.embed(list(texts), batch_size=self.batch_size)
+        return [vector.tolist() for vector in vectors]
+
+    def embed_query(self, text: str) -> list[float]:
+        return next(iter(self.model.query_embed(text))).tolist()
 
 
 def build_embeddings(config: Config) -> Any:
     """Create the FastEmbed embedding model. The first call downloads the model files."""
-    from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
-
-    return FastEmbedEmbeddings(model_name=config.embedding_model)
+    return FastEmbedTextEmbeddings(model_name=config.embedding_model)
 
 
 def open_vector_store(config: Config, embeddings: Any = None, must_exist: bool = False) -> Any:
